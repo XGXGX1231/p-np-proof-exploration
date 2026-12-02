@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "star_3cnf": [
+    {
+      "k": 1,
+      "variables": 3,
+      "clauses": 1,
+      "models": 7,
+      "translation_symmetries": [
+        0
+      ],
+      "minimum_exact_affine_coordinates": 3
+    },
+    {
+      "k": 2,
+      "variables": 5,
+      "clauses": 2,
+      "models": 25,
+      "translation_symmetries": [
+        0
+      ],
+      "minimum_exact_affine_coordinates": 5
+    },
+    {
+      "k": 3,
+      "variables": 7,
+      "clauses": 3,
+      "models": 91,
+      "translation_symmetries": [
+        0
+      ],
+      "minimum_exact_affine_coordinates": 7
+    },
+    {
+      "k": 4,
+      "variables": 9,
+      "clauses": 4,
+      "models": 337,
+      "translation_symmetries": [
+        0
+      ],
+      "minimum_exact_affine_coordinates": 9
+    },
+    {
+      "k": 5,
+      "variables": 11,
+      "clauses": 5,
+      "models": 1267,
+      "translation_symmetries": [
+        0
+      ],
+      "minimum_exact_affine_coordinates": 11
+    }
+  ],
+  "symmetry_unsat_reduction_cases": 512,
+  "reduction_counts": {
+    "G_sat": 95,
+    "G_unsat": 417
+  },
+  "invertible_coordinate_checks": 1000,
+  "seed": 20261205,
+  "failures": 0,
+  "script_sha256": "66d23e92feeaf380dd70fe087040eed70ab9fab407053f28fb29f15f57820236",
+  "scope": "Finite checks only. The explicit stabilizer enumerator is exponential, not a SAT polynomial algorithm."
+}

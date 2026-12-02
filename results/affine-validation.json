@@ -1,0 +1,776 @@
+{
+  "schema": 1,
+  "timestamp": "2026-12-02T14:23:32.736040+08:00",
+  "python": "3.12.10",
+  "research_status": "No P=NP or P!=NP proof. O(alpha_w^rho poly(N)) is exponential in general.",
+  "integration_tests": {
+    "run": 50,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true
+  },
+  "mixed_differential": {
+    "seed": 20261204,
+    "cases": 5000,
+    "counts": {
+      "unsat": 2707,
+      "sat": 2293
+    },
+    "mismatches": 0,
+    "witness_failures": 0,
+    "rank_drop_checks": 12305,
+    "rank_drop_violations": 0,
+    "initial_dimensions": {
+      "-1": 394,
+      "0": 464,
+      "1": 1082,
+      "2": 953,
+      "3": 766,
+      "4": 486,
+      "5": 360,
+      "6": 268,
+      "7": 158,
+      "8": 69
+    },
+    "initial_relevant_ranks": {
+      "0": 1014,
+      "1": 1082,
+      "2": 916,
+      "3": 751,
+      "4": 454,
+      "5": 324,
+      "6": 260,
+      "7": 141,
+      "8": 58
+    }
+  },
+  "alpha_2": 1.6180339887498945,
+  "alpha_3": 1.839286755214161,
+  "saved_residual_cores": [
+    {
+      "kind": "sat",
+      "clauses": 36,
+      "solver_stats": {
+        "nodes": 8,
+        "max_depth": 7,
+        "max_clause_rank": 3,
+        "initial_dimension": 8,
+        "initial_relevant_rank": 8,
+        "branches_by_rank": {
+          "1": 4,
+          "2": 2,
+          "3": 1
+        },
+        "generated_branches": 11,
+        "rank_drop_checks": 11,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 29,
+        "affine_false_clauses": 0,
+        "max_frontier": 5
+      },
+      "binary_encoding_variables": 116,
+      "independent_xor_rows": 36,
+      "encoded_dimension_and_rho": 80,
+      "encoded_instance_was_not_searched": true
+    },
+    {
+      "kind": "unsat",
+      "clauses": 34,
+      "solver_stats": {
+        "nodes": 21,
+        "max_depth": 7,
+        "max_clause_rank": 3,
+        "initial_dimension": 8,
+        "initial_relevant_rank": 8,
+        "branches_by_rank": {
+          "1": 13,
+          "2": 2,
+          "3": 1
+        },
+        "generated_branches": 20,
+        "rank_drop_checks": 20,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 92,
+        "affine_false_clauses": 5,
+        "max_frontier": 4
+      },
+      "binary_encoding_variables": 110,
+      "independent_xor_rows": 34,
+      "encoded_dimension_and_rho": 76,
+      "encoded_instance_was_not_searched": true
+    }
+  ],
+  "rank_one_examples": [
+    {
+      "rho": 1,
+      "stats": {
+        "nodes": 2,
+        "max_depth": 1,
+        "max_clause_rank": 1,
+        "initial_dimension": 1,
+        "initial_relevant_rank": 1,
+        "branches_by_rank": {
+          "1": 1
+        },
+        "generated_branches": 1,
+        "rank_drop_checks": 1,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "rho": 6,
+      "stats": {
+        "nodes": 7,
+        "max_depth": 6,
+        "max_clause_rank": 1,
+        "initial_dimension": 6,
+        "initial_relevant_rank": 6,
+        "branches_by_rank": {
+          "1": 6
+        },
+        "generated_branches": 6,
+        "rank_drop_checks": 6,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "rho": 32,
+      "stats": {
+        "nodes": 33,
+        "max_depth": 32,
+        "max_clause_rank": 1,
+        "initial_dimension": 32,
+        "initial_relevant_rank": 32,
+        "branches_by_rank": {
+          "1": 32
+        },
+        "generated_branches": 32,
+        "rank_drop_checks": 32,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    }
+  ],
+  "graph_examples": [
+    {
+      "vertices": 5,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 6,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 5,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 6,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 7,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 6,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 7,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 8,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 7,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 8,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 9,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 8,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 9,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 10,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 9,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 10,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 11,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 10,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 11,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 12,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 11,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 12,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 13,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 12,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 13,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 14,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 13,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 14,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 15,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 14,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 15,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 16,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 15,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 16,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 17,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 16,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 17,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 18,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 17,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 18,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 19,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 18,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 19,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 20,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 19,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 20,
+      "odd": false,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": 21,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    },
+    {
+      "vertices": 20,
+      "odd": true,
+      "stats": {
+        "nodes": 1,
+        "max_depth": 0,
+        "max_clause_rank": 0,
+        "initial_dimension": -1,
+        "initial_relevant_rank": 0,
+        "branches_by_rank": {},
+        "generated_branches": 0,
+        "rank_drop_checks": 0,
+        "rank_drop_violations": 0,
+        "affine_true_clauses": 0,
+        "affine_false_clauses": 0,
+        "max_frontier": 1
+      }
+    }
+  ],
+  "shared_witness_example": {
+    "sat": true,
+    "model": {
+      "1": true,
+      "2": true
+    },
+    "stats": {
+      "nodes": 2,
+      "max_depth": 1,
+      "max_clause_rank": 1,
+      "initial_dimension": 1,
+      "initial_relevant_rank": 1,
+      "branches_by_rank": {
+        "1": 1
+      },
+      "generated_branches": 1,
+      "rank_drop_checks": 1,
+      "rank_drop_violations": 0,
+      "affine_true_clauses": 0,
+      "affine_false_clauses": 0,
+      "max_frontier": 1
+    }
+  },
+  "sha256": {
+    "experiments/run_affine_validation.py": "eb4d073feff334b8741617edb6e549d3d8b9bd5d33d920bc0c41b540854c9549",
+    "src/affine_sat.py": "e1496aac7e8aed40273a74ba19cb5d29241776b0ec339bdb2bc030f07e13ea63",
+    "src/binary_xor_reduction.py": "e50b74bd7efe07ef622d9eb2bf961ec991df7054c25ef9286272c0788909015e",
+    "src/sat_lab.py": "9f7a58172713518e19074f82c4ea52c78342c91a06e23de7a571c2f125fe83ce",
+    "src/xor_blocks.py": "4521ebe68382156154db6d084e1516ef813e202b4a4dbc7f67d82d5de0ee2295",
+    "tests/test_affine_sat.py": "af453a6b24ae24a456f5dc095ef8a72be5694c6171071f93582f1fe88ab94a59",
+    "tests/test_binary_xor_reduction.py": "d4493a3464ec4f9a4991c14b87ebcc4315b48d61b974258eaa6c24b1799c1134",
+    "tests/test_sat_lab.py": "49b96a42f41cf1e89282e578ded9cbf617612f70ee79f983a68725c5788c3010",
+    "tests/test_xor_blocks.py": "c1ae6bff5d320126035ecdb41b6be638c6dc0eaef52cb0726e74d71da3a09f2e"
+  },
+  "elapsed_seconds": 2.351709
+}

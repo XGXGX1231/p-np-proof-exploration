@@ -13,3 +13,10 @@
 
 本轮将这些已知规则实现并做差分核验，不声称重新发现了全新的通用算法。
 局部停滞族的证明完整写在本项目笔记；它只针对具体的局部规则组合。
+
+## 共同 XOR 推理的文献定位
+
+- [Laitinen、Junttila、Niemelä（2012）：Extending Clause Learning SAT Solvers with Complete Parity Reasoning](https://arxiv.org/abs/1207.0988)
+  作者论文介绍 DPLL(XOR)、增量 Gauss-Jordan 推理及变量消元；本项目不把这些基本思想声称为新发现。
+- [Soos（2012）：Enhanced Gaussian Elimination in DPLL-based SAT Solvers](https://easychair.org/publications/paper/j1D)
+  作者论文记录搜索过程中高斯消元的增强；本轮简单分支界不宣称优于已有最优 SAT 算法。

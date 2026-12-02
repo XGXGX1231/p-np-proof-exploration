@@ -10,7 +10,9 @@
 
 - `研究进度.md`：此前各轮推导，保留适用条件及未完成命题。
 - `notes/2026-12-02-elimination.md`：本轮的规模界、局部规则停滞族及复杂度审查。
-- `src/xor_blocks.py`: exact complete parity-block extraction and GF(2) elimination.
+- `src/xor_blocks.py`：完整奇偶子句组的精确提取和 GF(2) 高斯消元。
+- `src/affine_sat.py`：保留共同线性见证的精确仿射分支，含原模型与秩下降检查。
+- `src/binary_xor_reduction.py`：3-CNF 到二元 CNF 与三元 XOR 的投影保真归约。
 - `src/sat_lab.py`：仅依赖 Python 标准库的确定性精确 SAT 实验程序。
 - `tests/test_sat_lab.py`：独立编写的穷举与投影保真测试。
 - `experiments/run_validation.py`：固定种子的差分实验与奇偶实例核验。
@@ -24,11 +26,15 @@
 python -m unittest discover -s tests -v
 python experiments/run_validation.py
 python experiments/find_residual_core.py
+python experiments/run_affine_validation.py
+python experiments/check_affine_quotients.py
 ```
 
 求解器包含单位传播、纯文字赋值、子句数不增的精确变量消元和阻塞子句删除。
 局部规则无可用项时进行两个确定性分支，逆序恢复原公式的满足赋值。
 其已证明的总体时间上界仍是 `O(2^n poly(N))`，尚无一般输入上的多项式分支数界。
+
+另一个混合求解器的已证明上界为 `O(alpha_w^rho poly(N))`，其中 rho 为全部 CNF 文字在线性解空间中的全局变化秩，alpha_3 约为 1.839286755。一般输入的 rho 未被证明为对数规模，所以该算法仍是指数上界。单纯换高斯坐标不降低 rho；精确语义商的识别成本也不能忽略，证明与反例见 `notes/2026-12-02-affine-quotients.md`。
 
 ## 研究边界
 
