@@ -1,0 +1,369 @@
+{
+  "schema": 1,
+  "timestamp": "2026-12-02T15:18:12.947541+08:00",
+  "python": "3.12.10",
+  "research_status": "No P=NP proof. Deficiency-time one-sided random detection; exact wrapper retains exponential fallback.",
+  "integration_tests": {
+    "run": 107,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true
+  },
+  "numeric_differential": {
+    "seed": 20261207,
+    "cases": 240,
+    "maximum_direct_oracle_dimension": 4,
+    "mismatches": 0,
+    "stats": {
+      "numeric_calls": 240,
+      "regular_calls": 377,
+      "subset_visits": 1457,
+      "singular_calls": 41,
+      "max_series_length": 4,
+      "max_parameter": 3
+    },
+    "singular_nonzero_fixture": {
+      "value": 6,
+      "stats": {
+        "numeric_calls": 1,
+        "regular_calls": 4,
+        "subset_visits": 8,
+        "singular_calls": 1,
+        "max_series_length": 2,
+        "max_parameter": 1
+      }
+    }
+  },
+  "mixed_differential": {
+    "cases": 360,
+    "maximum_variables": 5,
+    "sampling_trials": 2,
+    "explicit_deficiency_budget": 3,
+    "statuses": {
+      "sat": 253,
+      "unsat": 54,
+      "unknown": 53
+    },
+    "reasons": {
+      "full_independent_representatives": 236,
+      "affine_false_clause": 38,
+      "all_weighted_trials_zero": 53,
+      "inconsistent_affine_system": 16,
+      "nonzero_weighted_sum_and_verified_original_model": 17
+    },
+    "ground_truth": {
+      "sat": 253,
+      "unsat": 107
+    },
+    "verified_model_returns": 253,
+    "false_sat_or_structural_unsat": 0,
+    "exact_wrapper_mismatches": 0,
+    "exact_fallback_cases": 70,
+    "fixed_seeds_are_experiments_not_derandomization": true
+  },
+  "fixed_deficiency_growing_rank": [
+    {
+      "rank": 3,
+      "clauses": 4,
+      "status": "sat",
+      "stats": {
+        "reduction": {
+          "input_variables": 3,
+          "input_clauses": 4,
+          "active_clauses": 4,
+          "affine_true_clauses": 0,
+          "representative_count": 3,
+          "deficiency": 1,
+          "core_rank": 3,
+          "core_clauses": 4,
+          "rho": 3,
+          "matroid": {
+            "augmentations": 3,
+            "independence_oracle_calls": 22,
+            "max_path_length": 1,
+            "ground_elements": 8,
+            "exchange_graph_searches": 4
+          }
+        },
+        "trials_requested": 4,
+        "trials_used": 1,
+        "random_source": "seeded",
+        "field_size": 32,
+        "field_bits": 5,
+        "numeric": {
+          "numeric_calls": 6,
+          "regular_calls": 10,
+          "subset_visits": 20,
+          "singular_calls": 1,
+          "max_series_length": 2,
+          "max_parameter": 1
+        },
+        "core_rank": 3,
+        "deficiency": 1,
+        "miss_probability_bound": null,
+        "selected_original_literals": [
+          1,
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "clauses": 7,
+      "status": "sat",
+      "stats": {
+        "reduction": {
+          "input_variables": 6,
+          "input_clauses": 7,
+          "active_clauses": 7,
+          "affine_true_clauses": 0,
+          "representative_count": 6,
+          "deficiency": 1,
+          "core_rank": 6,
+          "core_clauses": 7,
+          "rho": 6,
+          "matroid": {
+            "augmentations": 6,
+            "independence_oracle_calls": 61,
+            "max_path_length": 1,
+            "ground_elements": 14,
+            "exchange_graph_searches": 7
+          }
+        },
+        "trials_requested": 4,
+        "trials_used": 1,
+        "random_source": "seeded",
+        "field_size": 32,
+        "field_bits": 5,
+        "numeric": {
+          "numeric_calls": 13,
+          "regular_calls": 48,
+          "subset_visits": 96,
+          "singular_calls": 5,
+          "max_series_length": 2,
+          "max_parameter": 1
+        },
+        "core_rank": 6,
+        "deficiency": 1,
+        "miss_probability_bound": null,
+        "selected_original_literals": [
+          1,
+          2,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "clauses": 11,
+      "status": "sat",
+      "stats": {
+        "reduction": {
+          "input_variables": 10,
+          "input_clauses": 11,
+          "active_clauses": 11,
+          "affine_true_clauses": 0,
+          "representative_count": 10,
+          "deficiency": 1,
+          "core_rank": 10,
+          "core_clauses": 11,
+          "rho": 10,
+          "matroid": {
+            "augmentations": 10,
+            "independence_oracle_calls": 144,
+            "max_path_length": 1,
+            "ground_elements": 22,
+            "exchange_graph_searches": 11
+          }
+        },
+        "trials_requested": 4,
+        "trials_used": 1,
+        "random_source": "seeded",
+        "field_size": 64,
+        "field_bits": 6,
+        "numeric": {
+          "numeric_calls": 13,
+          "regular_calls": 24,
+          "subset_visits": 48,
+          "singular_calls": 1,
+          "max_series_length": 2,
+          "max_parameter": 1
+        },
+        "core_rank": 10,
+        "deficiency": 1,
+        "miss_probability_bound": null,
+        "selected_original_literals": [
+          1,
+          1,
+          10,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    }
+  ],
+  "tree_contradictions": [
+    {
+      "depth": 3,
+      "clauses": 8,
+      "rank": 7,
+      "status": "unknown",
+      "stats": {
+        "reduction": {
+          "input_variables": 7,
+          "input_clauses": 8,
+          "active_clauses": 8,
+          "affine_true_clauses": 0,
+          "representative_count": 7,
+          "deficiency": 1,
+          "core_rank": 7,
+          "core_clauses": 8,
+          "rho": 7,
+          "matroid": {
+            "augmentations": 7,
+            "independence_oracle_calls": 149,
+            "max_path_length": 3,
+            "ground_elements": 24,
+            "exchange_graph_searches": 8
+          }
+        },
+        "trials_requested": 1,
+        "trials_used": 1,
+        "random_source": "seeded",
+        "field_size": 64,
+        "field_bits": 6,
+        "numeric": {
+          "numeric_calls": 1,
+          "regular_calls": 1,
+          "subset_visits": 2,
+          "singular_calls": 0,
+          "max_series_length": 2,
+          "max_parameter": 1
+        },
+        "core_rank": 7,
+        "deficiency": 1,
+        "miss_probability_bound": null
+      }
+    },
+    {
+      "depth": 4,
+      "clauses": 16,
+      "rank": 15,
+      "status": "unknown",
+      "stats": {
+        "reduction": {
+          "input_variables": 15,
+          "input_clauses": 16,
+          "active_clauses": 16,
+          "affine_true_clauses": 0,
+          "representative_count": 15,
+          "deficiency": 1,
+          "core_rank": 15,
+          "core_clauses": 16,
+          "rho": 15,
+          "matroid": {
+            "augmentations": 15,
+            "independence_oracle_calls": 953,
+            "max_path_length": 3,
+            "ground_elements": 64,
+            "exchange_graph_searches": 16
+          }
+        },
+        "trials_requested": 1,
+        "trials_used": 1,
+        "random_source": "seeded",
+        "field_size": 128,
+        "field_bits": 7,
+        "numeric": {
+          "numeric_calls": 1,
+          "regular_calls": 1,
+          "subset_visits": 2,
+          "singular_calls": 0,
+          "max_series_length": 2,
+          "max_parameter": 1
+        },
+        "core_rank": 15,
+        "deficiency": 1,
+        "miss_probability_bound": null
+      }
+    },
+    {
+      "depth": 5,
+      "clauses": 32,
+      "rank": 31,
+      "status": "unknown",
+      "stats": {
+        "reduction": {
+          "input_variables": 31,
+          "input_clauses": 32,
+          "active_clauses": 32,
+          "affine_true_clauses": 0,
+          "representative_count": 31,
+          "deficiency": 1,
+          "core_rank": 31,
+          "core_clauses": 32,
+          "rho": 31,
+          "matroid": {
+            "augmentations": 31,
+            "independence_oracle_calls": 8710,
+            "max_path_length": 5,
+            "ground_elements": 160,
+            "exchange_graph_searches": 32
+          }
+        },
+        "trials_requested": 1,
+        "trials_used": 1,
+        "random_source": "seeded",
+        "field_size": 256,
+        "field_bits": 8,
+        "numeric": {
+          "numeric_calls": 1,
+          "regular_calls": 1,
+          "subset_visits": 2,
+          "singular_calls": 0,
+          "max_series_length": 2,
+          "max_parameter": 1
+        },
+        "core_rank": 31,
+        "deficiency": 1,
+        "miss_probability_bound": null
+      }
+    }
+  ],
+  "sha256": {
+    "experiments/run_affine_validation.py": "eb4d073feff334b8741617edb6e549d3d8b9bd5d33d920bc0c41b540854c9549",
+    "experiments/run_validation.py": "2e90362c7be7a7b4965e75d956426e7b84d263cea299fa4631f169879683f564",
+    "experiments/run_weighted_validation.py": "a269dd0c204d11a3037e37e8020e66cc6c041cbcbcc6fe3361ee7bdaf7929ed6",
+    "src/affine_closure.py": "3e4810daa160d461ab746da669e933f0e30662d12e2a98eae7eeb178d89b16a4",
+    "src/affine_sat.py": "e1496aac7e8aed40273a74ba19cb5d29241776b0ec339bdb2bc030f07e13ea63",
+    "src/binary_xor_reduction.py": "e50b74bd7efe07ef622d9eb2bf961ec991df7054c25ef9286272c0788909015e",
+    "src/boolean_sum.py": "54c118af9deb41ddec184949ea6c2cfdce01af6ace53e24d3dc3155437007935",
+    "src/rado_sat.py": "837968ac45054d9f9e9d0b04b7ebb42df5ef39430731ea27898066bc4fd3fe62",
+    "src/sat_lab.py": "9f7a58172713518e19074f82c4ea52c78342c91a06e23de7a571c2f125fe83ce",
+    "src/weighted_sat.py": "946e373004ce91b485fe000f5bef0152fa9aeb3ed6af389ffb01dd0e36691b69",
+    "src/xor_blocks.py": "4521ebe68382156154db6d084e1516ef813e202b4a4dbc7f67d82d5de0ee2295",
+    "tests/test_affine_closure.py": "2cde6d43a35778ba7e0ed0b49c1b0a74c2b83710ae4f70add5594a1049dc5b4f",
+    "tests/test_affine_covers.py": "33cbd4ca6930a2d3b0e72de22def0b41abd6f33b3e526b4a30792242b65443d7",
+    "tests/test_affine_sat.py": "af453a6b24ae24a456f5dc095ef8a72be5694c6171071f93582f1fe88ab94a59",
+    "tests/test_binary_xor_reduction.py": "d4493a3464ec4f9a4991c14b87ebcc4315b48d61b974258eaa6c24b1799c1134",
+    "tests/test_boolean_sum.py": "ef524bc45a0e176c9f1eb27a37b427e1ad74e81557e70047879f2e155b0d220b",
+    "tests/test_rado_core.py": "b049bb2613f19d595c97fbfb4fe067cdf6b446ff40b209d2b888d70c5792d77e",
+    "tests/test_sat_lab.py": "49b96a42f41cf1e89282e578ded9cbf617612f70ee79f983a68725c5788c3010",
+    "tests/test_weighted_sat.py": "564da7e132a739d919f84b5c2c055b529ceb9aa70e6537555f2b728391fc0eff",
+    "tests/test_xor_blocks.py": "c1ae6bff5d320126035ecdb41b6be638c6dc0eaef52cb0726e74d71da3a09f2e"
+  },
+  "elapsed_seconds": 3.157179
+}

@@ -1,0 +1,5772 @@
+{
+  "all_linear_splits": [
+    {
+      "mask": 1,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "remaining_clauses": 4,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "remaining_clauses": 4,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1
+      ]
+    },
+    {
+      "mask": 2,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "remaining_clauses": 6,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "remaining_clauses": 6,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2
+      ]
+    },
+    {
+      "mask": 3,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "remaining_clauses": 6,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "remaining_clauses": 6,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2
+      ]
+    },
+    {
+      "mask": 4,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 6,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 6,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3
+      ]
+    },
+    {
+      "mask": 5,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 6,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 6,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3
+      ]
+    },
+    {
+      "mask": 6,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3
+      ]
+    },
+    {
+      "mask": 7,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mask": 8,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4
+      ]
+    },
+    {
+      "mask": 9,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4
+      ]
+    },
+    {
+      "mask": 10,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4
+      ]
+    },
+    {
+      "mask": 11,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "mask": 12,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4
+      ]
+    },
+    {
+      "mask": 13,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "mask": 14,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mask": 15,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mask": 16,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        5
+      ]
+    },
+    {
+      "mask": 17,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        5
+      ]
+    },
+    {
+      "mask": 18,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        5
+      ]
+    },
+    {
+      "mask": 19,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "mask": 20,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        5
+      ]
+    },
+    {
+      "mask": 21,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "mask": 22,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "mask": 23,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "mask": 24,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 25,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 26,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 27,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 28,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 29,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 30,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 31,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "mask": 32,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        6
+      ]
+    },
+    {
+      "mask": 33,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        6
+      ]
+    },
+    {
+      "mask": 34,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        6
+      ]
+    },
+    {
+      "mask": 35,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "mask": 36,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        6
+      ]
+    },
+    {
+      "mask": 37,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "mask": 38,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "mask": 39,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "mask": 40,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 41,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 42,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 43,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 44,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 45,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 46,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 47,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "mask": 48,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 49,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 50,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 51,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 52,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 53,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 54,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 55,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 56,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 57,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 58,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 59,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 60,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 61,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 62,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 63,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "mask": 64,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        7
+      ]
+    },
+    {
+      "mask": 65,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        7
+      ]
+    },
+    {
+      "mask": 66,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        7
+      ]
+    },
+    {
+      "mask": 67,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "mask": 68,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        7
+      ]
+    },
+    {
+      "mask": 69,
+      "outcomes": [
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 1,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 7,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "mask": 70,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "mask": 71,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "mask": 72,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 73,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 74,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 75,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 76,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 77,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 78,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 79,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "mask": 80,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 81,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 82,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 83,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 84,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 85,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 86,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 87,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 88,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 89,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 90,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 91,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 92,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 93,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 94,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 95,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "mask": 96,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 97,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 98,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 99,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 100,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 101,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 102,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 103,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 104,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 105,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 106,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 107,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 108,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 109,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 110,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 111,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 112,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 113,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 114,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 115,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 116,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 117,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 118,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 119,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 120,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 121,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 122,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 123,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 124,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 125,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 126,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "mask": 127,
+      "outcomes": [
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 0,
+          "status": "reduced"
+        },
+        {
+          "delta": 2,
+          "rank1_enforcements": 0,
+          "remaining_clause_ranks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "remaining_clauses": 8,
+          "rhs": 1,
+          "status": "reduced"
+        }
+      ],
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "bounded_family_checks": [
+    {
+      "clauses": 2,
+      "complement_pair_merge_result": [
+        []
+      ],
+      "depth": 1,
+      "old_solver_branch_decisions": 0,
+      "old_solver_sat": false,
+      "variables": 1,
+      "width": 1
+    },
+    {
+      "clauses": 4,
+      "closed_delta": 1,
+      "closed_status": "reduced",
+      "codimension": 0,
+      "complement_pair_merge_result": [
+        []
+      ],
+      "depth": 2,
+      "old_solver_branch_decisions": 0,
+      "old_solver_sat": false,
+      "rank1_enforcements": 0,
+      "variables": 3,
+      "width": 2
+    },
+    {
+      "clauses": 8,
+      "closed_delta": 1,
+      "closed_status": "reduced",
+      "codimension": 1,
+      "complement_pair_merge_result": [
+        []
+      ],
+      "depth": 3,
+      "old_solver_branch_decisions": 0,
+      "old_solver_sat": false,
+      "rank1_enforcements": 0,
+      "variables": 7,
+      "width": 3
+    },
+    {
+      "clauses": 16,
+      "closed_delta": 1,
+      "closed_status": "reduced",
+      "codimension": 2,
+      "complement_pair_merge_result": [
+        []
+      ],
+      "depth": 4,
+      "old_solver_branch_decisions": 0,
+      "old_solver_sat": false,
+      "rank1_enforcements": 0,
+      "variables": 15,
+      "width": 4
+    },
+    {
+      "clauses": 32,
+      "closed_delta": 1,
+      "closed_status": "reduced",
+      "codimension": 3,
+      "complement_pair_merge_result": [
+        []
+      ],
+      "depth": 5,
+      "old_solver_branch_decisions": 0,
+      "old_solver_sat": false,
+      "rank1_enforcements": 0,
+      "variables": 31,
+      "width": 5
+    },
+    {
+      "clauses": 64,
+      "closed_delta": 1,
+      "closed_status": "reduced",
+      "codimension": 4,
+      "complement_pair_merge_result": [
+        []
+      ],
+      "depth": 6,
+      "old_solver_branch_decisions": 0,
+      "old_solver_sat": false,
+      "rank1_enforcements": 0,
+      "variables": 63,
+      "width": 6
+    }
+  ],
+  "experiment": "rank-one-saturation-and-rado-core-deficiency-branching",
+  "interface": "decision_and_measurement_only_no_original_model_lifting",
+  "parent": {
+    "clauses": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        -4
+      ],
+      [
+        1,
+        -2,
+        5
+      ],
+      [
+        1,
+        -2,
+        -5
+      ],
+      [
+        -1,
+        3,
+        6
+      ],
+      [
+        -1,
+        3,
+        -6
+      ],
+      [
+        -1,
+        -3,
+        7
+      ],
+      [
+        -1,
+        -3,
+        -7
+      ]
+    ],
+    "delta": 1,
+    "depth": 3,
+    "maximum_proper_subset_deficiency": 0,
+    "original_model_count": 0,
+    "status": "reduced",
+    "variables": 7
+  },
+  "python_version": "3.12.10",
+  "schema_version": 1,
+  "source_sha256": {
+    "experiments/check_deficiency_branching.py": "fe998fe140293edb2eda8967b97ef7ed3016e492a1d54a2da3c7815c41d91b96",
+    "src/affine_closure.py": "3e4810daa160d461ab746da669e933f0e30662d12e2a98eae7eeb178d89b16a4",
+    "src/affine_sat.py": "e1496aac7e8aed40273a74ba19cb5d29241776b0ec339bdb2bc030f07e13ea63",
+    "src/rado_sat.py": "837968ac45054d9f9e9d0b04b7ebb42df5ef39430731ea27898066bc4fd3fe62",
+    "src/sat_lab.py": "9f7a58172713518e19074f82c4ea52c78342c91a06e23de7a571c2f125fe83ce",
+    "src/xor_blocks.py": "4521ebe68382156154db6d084e1516ef813e202b4a4dbc7f67d82d5de0ee2295",
+    "tests/test_affine_closure.py": "2cde6d43a35778ba7e0ed0b49c1b0a74c2b83710ae4f70add5594a1049dc5b4f"
+  },
+  "summary": {
+    "all_branches_reduced": true,
+    "any_split_with_both_children_rejected_or_lower_delta": false,
+    "branches": 254,
+    "delta_fpt_ruled_out": false,
+    "delta_histogram": {
+      "1": 42,
+      "2": 212
+    },
+    "nonzero_linear_functionals": 127,
+    "p_equals_np_proved": false,
+    "rank1_enforcements": 0,
+    "remaining_clause_rank_histogram": {
+      "2": 56,
+      "3": 1920
+    },
+    "weak_plus_one_bound_sharp": true
+  }
+}

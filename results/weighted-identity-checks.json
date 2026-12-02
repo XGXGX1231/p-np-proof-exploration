@@ -1,0 +1,61 @@
+{
+  "scope": "Independent bounded audit, not full implementation or proof certification",
+  "field": "GF(16), modulus x^4+x+1",
+  "seed": 2026120211,
+  "matrix_cases": 144,
+  "regular_pivot_cases": 70,
+  "singular_pivot_cases": 74,
+  "pivot_classification_note": "The regular/singular counts concern the first r rows; the production engine may select another invertible minor.",
+  "r_values": [
+    1,
+    2,
+    3
+  ],
+  "k_values": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "row_allocation_mismatches": 0,
+  "regular_series_mismatches": 0,
+  "singular_interpolation_mismatches": 0,
+  "witness_criterion_cores": 90,
+  "satisfiable_cores": 53,
+  "unique_original_literal_selection_witnesses": 53,
+  "witness_criterion_mismatches": 0,
+  "witness_recoveries_verified": 53,
+  "recovery_unit_specialization_evaluations": 146,
+  "recovery_failures": 0,
+  "rank_without_matched_clauses_counterexample": {
+    "variables": 4,
+    "clauses": 4,
+    "total_normal_rank": 4,
+    "maximum_deficiency": 1,
+    "satisfying_assignments": 3,
+    "formal_weighted_sum_nonzero": false,
+    "shows_matched_core_premise_is_necessary": true
+  },
+  "reference_date": "2026-11-23",
+  "reference": "https://airaxiv.com/papers/view/2611.0031/",
+  "reference_lean_artifacts_checked": false,
+  "reference_implementation_used": false,
+  "priority_claimed": false,
+  "production_engine_crosschecks": 290,
+  "production_engine_mismatches": 0,
+  "production_engine_stats": {
+    "numeric_calls": 290,
+    "regular_calls": 343,
+    "subset_visits": 886,
+    "singular_calls": 24,
+    "max_series_length": 4,
+    "max_parameter": 3
+  },
+  "timestamp": "2026-12-02T15:15:17.367579+08:00",
+  "sha256": {
+    "experiments/check_weighted_identity.py": "e5f8d19ccdc5418901ef9d54b8c34163c2ad101c1f463f4d30828177508afcba",
+    "notes/2026-12-02-weighted-core.md": "c1f3dbfb3ae74f8bbfb66d92e125a7dd0e25196fa3d936726ca008bc5c5b1253",
+    "src/boolean_sum.py": "54c118af9deb41ddec184949ea6c2cfdce01af6ace53e24d3dc3155437007935",
+    "tests/test_weighted_sat.py": "564da7e132a739d919f84b5c2c055b529ceb9aa70e6537555f2b728391fc0eff"
+  }
+}

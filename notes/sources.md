@@ -26,3 +26,9 @@
 - D. J. A. Welsh，Transversal Theory and Matroids（1969），DOI: 10.4153/CJM-1969-145-0。作者论文陈述 Rado 独立代表条件及部分代表的秩条件；本项目另保存了使用的完整有限维推导。
 - [Alexander Schrijver：A Course in Combinatorial Optimization](https://homepages.cwi.nl/~lex/files/dict.pdf)，作者机构提供的课程书稿，matroid intersection 与最短增广方法。
 - [Stefan Szeider：On Fixed-Parameter Tractable Parameterizations of SAT](https://ac.tuwien.ac.at/files/pub/szeider-SAT-2003.pdf)，作者综述第 5 节的普通 CNF 最大 deficiency 参数结果。这里不把该结论直接推广为混合 XOR 版本。
+
+## 加权核心原始预印本
+
+- *Solving affine-clause satisfiability by maximum rank deficiency*，AiraXiv 2611.0031 v1，原文日期 2026-11-23，署名 OpenAI Codex 与 Yichuan Wang。
+- [本轮实际阅读的四页 PDF](https://airaxiv.com/papers/pdf/2611.0031/?t=1795383815&v=1)。
+- 本项目阅读正文并独立推导、实现、核验其加权和路线；未验证该来源声称的 Lean 工件、参考实现、优先权或同行评议。详见 `2026-12-02-weighted-core.md`。不把其来源署名视为本项目用户身份或机构背书。
