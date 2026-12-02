@@ -1,0 +1,30 @@
+test_all_2952_three_variable_formulas_with_at_most_three_clauses (test_sat_lab.SatLabTests.test_all_2952_three_variable_formulas_with_at_most_three_clauses) ... ok
+test_all_512_two_variable_formulas (test_sat_lab.SatLabTests.test_all_512_two_variable_formulas) ... ok
+test_blocked_clause_projection_for_every_free_assignment (test_sat_lab.SatLabTests.test_blocked_clause_projection_for_every_free_assignment) ... ok
+test_blocked_on_free_variable_is_not_projection_preserving (test_sat_lab.SatLabTests.test_blocked_on_free_variable_is_not_projection_preserving) ... ok
+test_elimination_positive_negative_absent_and_contradictory_sides (test_sat_lab.SatLabTests.test_elimination_positive_negative_absent_and_contradictory_sides) ... ok
+test_elimination_preserves_every_free_assignment_exhaustively (test_sat_lab.SatLabTests.test_elimination_preserves_every_free_assignment_exhaustively) ... ok
+test_empty_formula_empty_clause_and_evaluator_defaults (test_sat_lab.SatLabTests.test_empty_formula_empty_clause_and_evaluator_defaults) ... ok
+test_normalize_duplicates_tautologies_subsumption (test_sat_lab.SatLabTests.test_normalize_duplicates_tautologies_subsumption) ... ok
+test_one_sided_single_occurrence_can_increase_literal_count (test_sat_lab.SatLabTests.test_one_sided_single_occurrence_can_increase_literal_count) ... ok
+test_pigeonhole_three_pigeons_two_holes_is_unsatisfiable (test_sat_lab.SatLabTests.test_pigeonhole_three_pigeons_two_holes_is_unsatisfiable) ... ok
+test_seeded_random_formulas_and_reconstructed_witnesses (test_sat_lab.SatLabTests.test_seeded_random_formulas_and_reconstructed_witnesses) ... ok
+test_seeded_three_variable_elimination_and_bce_projection (test_sat_lab.SatLabTests.test_seeded_three_variable_elimination_and_bce_projection) ... ok
+test_all_pattern_subsets_up_to_three_variables (test_xor_blocks.TestExtraction.test_all_pattern_subsets_up_to_three_variables) ... ok
+test_all_two_variable_formulas (test_xor_blocks.TestExtraction.test_all_two_variable_formulas) ... ok
+test_bad_literals (test_xor_blocks.TestExtraction.test_bad_literals) ... ok
+test_complete_incomplete_and_contradictory_classes (test_xor_blocks.TestExtraction.test_complete_incomplete_and_contradictory_classes) ... ok
+test_large_support_does_not_enumerate_missing_patterns (test_xor_blocks.TestExtraction.test_large_support_does_not_enumerate_missing_patterns) ... ok
+test_normalization_constants_and_generator_input (test_xor_blocks.TestExtraction.test_normalization_constants_and_generator_input) ... ok
+test_one_affine_model_cannot_decide_mixed_cnf (test_xor_blocks.TestExtraction.test_one_affine_model_cannot_decide_mixed_cnf) ... ok
+test_random_pointwise_equivalence (test_xor_blocks.TestExtraction.test_random_pointwise_equivalence) ... ok
+test_all_two_variable_systems (test_xor_blocks.TestGaussian.test_all_two_variable_systems) ... ok
+test_cycle_four_regular_tseitin_cores (test_xor_blocks.TestGaussian.test_cycle_four_regular_tseitin_cores) ... ok
+test_input_validation (test_xor_blocks.TestGaussian.test_input_validation) ... ok
+test_random_systems (test_xor_blocks.TestGaussian.test_random_systems) ... ok
+test_repetitions_empty_rows_and_gapped_ids (test_xor_blocks.TestGaussian.test_repetitions_empty_rows_and_gapped_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.417s
+
+OK

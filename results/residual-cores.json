@@ -1,0 +1,54 @@
+{
+  "seed": 20261203,
+  "attempted": 656,
+  "examples": {
+    "unsat": {
+      "attempt": 148,
+      "variables": 8,
+      "clauses": 34,
+      "width": 3,
+      "model_count": 0,
+      "local_rules_stalled": true,
+      "extracted_xor_equations": 0,
+      "solver_stats": {
+        "nodes": 3,
+        "decisions": 1,
+        "units": 6,
+        "pure": 0,
+        "blocked": 1,
+        "eliminated": 6,
+        "rejected_candidates": 8,
+        "peak_clauses": 34,
+        "peak_literals": 102,
+        "max_depth": 1
+      },
+      "example": "examples/residual-3cnf-unsat.cnf",
+      "sha256": "a87c17afed95971afa7d58503c250ef70623a2088c42bd6e15e897c66d44c565"
+    },
+    "sat": {
+      "attempt": 656,
+      "variables": 8,
+      "clauses": 36,
+      "width": 3,
+      "model_count": 2,
+      "local_rules_stalled": true,
+      "extracted_xor_equations": 0,
+      "solver_stats": {
+        "nodes": 2,
+        "decisions": 1,
+        "units": 0,
+        "pure": 2,
+        "blocked": 4,
+        "eliminated": 4,
+        "rejected_candidates": 8,
+        "peak_clauses": 36,
+        "peak_literals": 108,
+        "max_depth": 1
+      },
+      "example": "examples/residual-3cnf-sat.cnf",
+      "sha256": "5fcddbca04a8d1f1092df33729f391cd19d5530b33d3581b931804a976740d45"
+    }
+  },
+  "found_both": true,
+  "claim": "Finite counterexamples to completeness of these syntactic rules only; no general SAT lower bound."
+}

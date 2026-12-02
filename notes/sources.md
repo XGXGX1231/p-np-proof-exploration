@@ -1,0 +1,15 @@
+# 已核对的主要来源
+
+查阅日期：2026-12-02（Asia/Shanghai）。只以官方问题页面、作者论文及作者机构页面作本轮文献定位。
+
+- [Clay Mathematics Institute：P vs NP](https://www.claymath.org/millennium/p-vs-np/)
+  页面仍标为 **Unsolved**。本项目并未解决它。
+- [弗赖堡大学：Bounded Variable Elimination](https://cca.informatik.uni-freiburg.de/bounded-variable-elimination/)
+  列出 Niklas Eén、Armin Biere 的 SAT 2005 论文 *Effective Preprocessing in SAT through Variable and Clause Elimination*。
+- [Järvisalo、Biere、Heule：Blocked Clause Elimination](https://www.cs.utexas.edu/~marijn/publications/BCE.pdf)
+  阻塞子句删除的基础来源。
+- [Järvisalo、Biere：Reconstructing Solutions after Blocked Clause Elimination](https://fmv.jku.at/papers/JaervisaloBiere-SAT10.pdf)
+  §2 定义变量消元与阻塞删除；§3—4 证明单步与混合处理后逆序恢复满足赋值。
+
+本轮将这些已知规则实现并做差分核验，不声称重新发现了全新的通用算法。
+局部停滞族的证明完整写在本项目笔记；它只针对具体的局部规则组合。
