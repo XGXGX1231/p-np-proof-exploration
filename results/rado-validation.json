@@ -1,0 +1,474 @@
+{
+  "schema": 1,
+  "timestamp": "2026-12-02T14:47:00.136515+08:00",
+  "python": "3.12.10",
+  "research_status": "Polynomial core reduction only; the general fallback remains exponential. No P=NP or P!=NP proof.",
+  "integration_tests": {
+    "run": 72,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true
+  },
+  "mixed_differential": {
+    "seed": 20261206,
+    "cases": 4000,
+    "outcomes": {
+      "unsat": 1790,
+      "sat": 2210
+    },
+    "reduction_statuses": {
+      "unsat": 684,
+      "sat": 1433,
+      "reduced": 1883
+    },
+    "mismatches": 0,
+    "witness_failures": 0,
+    "strict_random_core_contractions": 267,
+    "all_models_checked_instances": 80,
+    "core_model_extensions_checked": 58,
+    "max_observed_shortest_path_length": 7,
+    "max_observed_oracle_calls": 297
+  },
+  "connected_padded_cores": [
+    {
+      "kind": "sat",
+      "outer_clauses": 4,
+      "variables": 16,
+      "total_clauses": 40,
+      "core_clauses": 36,
+      "stats": {
+        "reduction": {
+          "input_variables": 16,
+          "input_clauses": 40,
+          "active_clauses": 40,
+          "affine_true_clauses": 0,
+          "representative_count": 12,
+          "deficiency": 28,
+          "core_rank": 8,
+          "core_clauses": 36,
+          "rho": 12,
+          "matroid": {
+            "augmentations": 12,
+            "independence_oracle_calls": 1437,
+            "max_path_length": 1,
+            "ground_elements": 120,
+            "exchange_graph_searches": 13
+          }
+        },
+        "core_search": {
+          "nodes": 8,
+          "max_depth": 7,
+          "max_clause_rank": 3,
+          "initial_dimension": 12,
+          "initial_relevant_rank": 8,
+          "branches_by_rank": {
+            "1": 4,
+            "2": 2,
+            "3": 1
+          },
+          "generated_branches": 11,
+          "rank_drop_checks": 11,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 29,
+          "affine_false_clauses": 0,
+          "max_frontier": 5
+        }
+      }
+    },
+    {
+      "kind": "sat",
+      "outer_clauses": 12,
+      "variables": 32,
+      "total_clauses": 48,
+      "core_clauses": 36,
+      "stats": {
+        "reduction": {
+          "input_variables": 32,
+          "input_clauses": 48,
+          "active_clauses": 48,
+          "affine_true_clauses": 0,
+          "representative_count": 20,
+          "deficiency": 28,
+          "core_rank": 8,
+          "core_clauses": 36,
+          "rho": 20,
+          "matroid": {
+            "augmentations": 20,
+            "independence_oracle_calls": 6425,
+            "max_path_length": 1,
+            "ground_elements": 144,
+            "exchange_graph_searches": 21
+          }
+        },
+        "core_search": {
+          "nodes": 8,
+          "max_depth": 7,
+          "max_clause_rank": 3,
+          "initial_dimension": 20,
+          "initial_relevant_rank": 8,
+          "branches_by_rank": {
+            "1": 4,
+            "2": 2,
+            "3": 1
+          },
+          "generated_branches": 11,
+          "rank_drop_checks": 11,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 29,
+          "affine_false_clauses": 0,
+          "max_frontier": 5
+        }
+      }
+    },
+    {
+      "kind": "unsat",
+      "outer_clauses": 4,
+      "variables": 16,
+      "total_clauses": 38,
+      "core_clauses": 34,
+      "stats": {
+        "reduction": {
+          "input_variables": 16,
+          "input_clauses": 38,
+          "active_clauses": 38,
+          "affine_true_clauses": 0,
+          "representative_count": 12,
+          "deficiency": 26,
+          "core_rank": 8,
+          "core_clauses": 34,
+          "rho": 12,
+          "matroid": {
+            "augmentations": 12,
+            "independence_oracle_calls": 1627,
+            "max_path_length": 1,
+            "ground_elements": 114,
+            "exchange_graph_searches": 13
+          }
+        },
+        "core_search": {
+          "nodes": 21,
+          "max_depth": 7,
+          "max_clause_rank": 3,
+          "initial_dimension": 12,
+          "initial_relevant_rank": 8,
+          "branches_by_rank": {
+            "1": 13,
+            "2": 2,
+            "3": 1
+          },
+          "generated_branches": 20,
+          "rank_drop_checks": 20,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 92,
+          "affine_false_clauses": 5,
+          "max_frontier": 4
+        }
+      }
+    },
+    {
+      "kind": "unsat",
+      "outer_clauses": 12,
+      "variables": 32,
+      "total_clauses": 46,
+      "core_clauses": 34,
+      "stats": {
+        "reduction": {
+          "input_variables": 32,
+          "input_clauses": 46,
+          "active_clauses": 46,
+          "affine_true_clauses": 0,
+          "representative_count": 20,
+          "deficiency": 26,
+          "core_rank": 8,
+          "core_clauses": 34,
+          "rho": 20,
+          "matroid": {
+            "augmentations": 20,
+            "independence_oracle_calls": 6799,
+            "max_path_length": 1,
+            "ground_elements": 138,
+            "exchange_graph_searches": 21
+          }
+        },
+        "core_search": {
+          "nodes": 21,
+          "max_depth": 7,
+          "max_clause_rank": 3,
+          "initial_dimension": 20,
+          "initial_relevant_rank": 8,
+          "branches_by_rank": {
+            "1": 13,
+            "2": 2,
+            "3": 1
+          },
+          "generated_branches": 20,
+          "rank_drop_checks": 20,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 92,
+          "affine_false_clauses": 5,
+          "max_frontier": 4
+        }
+      }
+    }
+  ],
+  "deficiency_one_circuits": [
+    {
+      "dimension": 3,
+      "expected_sat": false,
+      "stats": {
+        "reduction": {
+          "input_variables": 4,
+          "input_clauses": 4,
+          "active_clauses": 4,
+          "affine_true_clauses": 0,
+          "representative_count": 3,
+          "deficiency": 1,
+          "core_rank": 3,
+          "core_clauses": 4,
+          "rho": 3,
+          "matroid": {
+            "augmentations": 3,
+            "independence_oracle_calls": 10,
+            "max_path_length": 1,
+            "ground_elements": 4,
+            "exchange_graph_searches": 4
+          }
+        },
+        "core_search": {
+          "nodes": 4,
+          "max_depth": 3,
+          "max_clause_rank": 1,
+          "initial_dimension": 3,
+          "initial_relevant_rank": 3,
+          "branches_by_rank": {
+            "1": 3
+          },
+          "generated_branches": 3,
+          "rank_drop_checks": 3,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 0,
+          "affine_false_clauses": 1,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "dimension": 3,
+      "expected_sat": true,
+      "stats": {
+        "reduction": {
+          "input_variables": 4,
+          "input_clauses": 4,
+          "active_clauses": 4,
+          "affine_true_clauses": 0,
+          "representative_count": 3,
+          "deficiency": 1,
+          "core_rank": 3,
+          "core_clauses": 4,
+          "rho": 3,
+          "matroid": {
+            "augmentations": 3,
+            "independence_oracle_calls": 10,
+            "max_path_length": 1,
+            "ground_elements": 4,
+            "exchange_graph_searches": 4
+          }
+        },
+        "core_search": {
+          "nodes": 4,
+          "max_depth": 3,
+          "max_clause_rank": 1,
+          "initial_dimension": 3,
+          "initial_relevant_rank": 3,
+          "branches_by_rank": {
+            "1": 3
+          },
+          "generated_branches": 3,
+          "rank_drop_checks": 3,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 1,
+          "affine_false_clauses": 0,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "dimension": 6,
+      "expected_sat": false,
+      "stats": {
+        "reduction": {
+          "input_variables": 7,
+          "input_clauses": 7,
+          "active_clauses": 7,
+          "affine_true_clauses": 0,
+          "representative_count": 6,
+          "deficiency": 1,
+          "core_rank": 6,
+          "core_clauses": 7,
+          "rho": 6,
+          "matroid": {
+            "augmentations": 6,
+            "independence_oracle_calls": 19,
+            "max_path_length": 1,
+            "ground_elements": 7,
+            "exchange_graph_searches": 7
+          }
+        },
+        "core_search": {
+          "nodes": 7,
+          "max_depth": 6,
+          "max_clause_rank": 1,
+          "initial_dimension": 6,
+          "initial_relevant_rank": 6,
+          "branches_by_rank": {
+            "1": 6
+          },
+          "generated_branches": 6,
+          "rank_drop_checks": 6,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 0,
+          "affine_false_clauses": 1,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "dimension": 6,
+      "expected_sat": true,
+      "stats": {
+        "reduction": {
+          "input_variables": 7,
+          "input_clauses": 7,
+          "active_clauses": 7,
+          "affine_true_clauses": 0,
+          "representative_count": 6,
+          "deficiency": 1,
+          "core_rank": 6,
+          "core_clauses": 7,
+          "rho": 6,
+          "matroid": {
+            "augmentations": 6,
+            "independence_oracle_calls": 19,
+            "max_path_length": 1,
+            "ground_elements": 7,
+            "exchange_graph_searches": 7
+          }
+        },
+        "core_search": {
+          "nodes": 7,
+          "max_depth": 6,
+          "max_clause_rank": 1,
+          "initial_dimension": 6,
+          "initial_relevant_rank": 6,
+          "branches_by_rank": {
+            "1": 6
+          },
+          "generated_branches": 6,
+          "rank_drop_checks": 6,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 1,
+          "affine_false_clauses": 0,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "dimension": 12,
+      "expected_sat": false,
+      "stats": {
+        "reduction": {
+          "input_variables": 13,
+          "input_clauses": 13,
+          "active_clauses": 13,
+          "affine_true_clauses": 0,
+          "representative_count": 12,
+          "deficiency": 1,
+          "core_rank": 12,
+          "core_clauses": 13,
+          "rho": 12,
+          "matroid": {
+            "augmentations": 12,
+            "independence_oracle_calls": 37,
+            "max_path_length": 1,
+            "ground_elements": 13,
+            "exchange_graph_searches": 13
+          }
+        },
+        "core_search": {
+          "nodes": 13,
+          "max_depth": 12,
+          "max_clause_rank": 1,
+          "initial_dimension": 12,
+          "initial_relevant_rank": 12,
+          "branches_by_rank": {
+            "1": 12
+          },
+          "generated_branches": 12,
+          "rank_drop_checks": 12,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 0,
+          "affine_false_clauses": 1,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "dimension": 12,
+      "expected_sat": true,
+      "stats": {
+        "reduction": {
+          "input_variables": 13,
+          "input_clauses": 13,
+          "active_clauses": 13,
+          "affine_true_clauses": 0,
+          "representative_count": 12,
+          "deficiency": 1,
+          "core_rank": 12,
+          "core_clauses": 13,
+          "rho": 12,
+          "matroid": {
+            "augmentations": 12,
+            "independence_oracle_calls": 37,
+            "max_path_length": 1,
+            "ground_elements": 13,
+            "exchange_graph_searches": 13
+          }
+        },
+        "core_search": {
+          "nodes": 13,
+          "max_depth": 12,
+          "max_clause_rank": 1,
+          "initial_dimension": 12,
+          "initial_relevant_rank": 12,
+          "branches_by_rank": {
+            "1": 12
+          },
+          "generated_branches": 12,
+          "rank_drop_checks": 12,
+          "rank_drop_violations": 0,
+          "affine_true_clauses": 1,
+          "affine_false_clauses": 0,
+          "max_frontier": 1
+        }
+      }
+    }
+  ],
+  "sha256": {
+    "experiments/run_affine_validation.py": "eb4d073feff334b8741617edb6e549d3d8b9bd5d33d920bc0c41b540854c9549",
+    "experiments/run_rado_validation.py": "aee547496598805233134fb3d1d5020e290fcde09d908ce16e6673a30b5e279c",
+    "experiments/run_validation.py": "2e90362c7be7a7b4965e75d956426e7b84d263cea299fa4631f169879683f564",
+    "src/affine_sat.py": "e1496aac7e8aed40273a74ba19cb5d29241776b0ec339bdb2bc030f07e13ea63",
+    "src/binary_xor_reduction.py": "e50b74bd7efe07ef622d9eb2bf961ec991df7054c25ef9286272c0788909015e",
+    "src/rado_sat.py": "837968ac45054d9f9e9d0b04b7ebb42df5ef39430731ea27898066bc4fd3fe62",
+    "src/sat_lab.py": "9f7a58172713518e19074f82c4ea52c78342c91a06e23de7a571c2f125fe83ce",
+    "src/xor_blocks.py": "4521ebe68382156154db6d084e1516ef813e202b4a4dbc7f67d82d5de0ee2295",
+    "tests/test_affine_covers.py": "33cbd4ca6930a2d3b0e72de22def0b41abd6f33b3e526b4a30792242b65443d7",
+    "tests/test_affine_sat.py": "af453a6b24ae24a456f5dc095ef8a72be5694c6171071f93582f1fe88ab94a59",
+    "tests/test_binary_xor_reduction.py": "d4493a3464ec4f9a4991c14b87ebcc4315b48d61b974258eaa6c24b1799c1134",
+    "tests/test_rado_core.py": "b049bb2613f19d595c97fbfb4fe067cdf6b446ff40b209d2b888d70c5792d77e",
+    "tests/test_sat_lab.py": "49b96a42f41cf1e89282e578ded9cbf617612f70ee79f983a68725c5788c3010",
+    "tests/test_xor_blocks.py": "c1ae6bff5d320126035ecdb41b6be638c6dc0eaef52cb0726e74d71da3a09f2e"
+  },
+  "elapsed_seconds": 3.164708
+}

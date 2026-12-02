@@ -20,3 +20,9 @@
   作者论文介绍 DPLL(XOR)、增量 Gauss-Jordan 推理及变量消元；本项目不把这些基本思想声称为新发现。
 - [Soos（2012）：Enhanced Gaussian Elimination in DPLL-based SAT Solvers](https://easychair.org/publications/paper/j1D)
   作者论文记录搜索过程中高斯消元的增强；本轮简单分支界不宣称优于已有最优 SAT 算法。
+
+## 独立代表、匹配与亏损
+
+- D. J. A. Welsh，Transversal Theory and Matroids（1969），DOI: 10.4153/CJM-1969-145-0。作者论文陈述 Rado 独立代表条件及部分代表的秩条件；本项目另保存了使用的完整有限维推导。
+- [Alexander Schrijver：A Course in Combinatorial Optimization](https://homepages.cwi.nl/~lex/files/dict.pdf)，作者机构提供的课程书稿，matroid intersection 与最短增广方法。
+- [Stefan Szeider：On Fixed-Parameter Tractable Parameterizations of SAT](https://ac.tuwien.ac.at/files/pub/szeider-SAT-2003.pdf)，作者综述第 5 节的普通 CNF 最大 deficiency 参数结果。这里不把该结论直接推广为混合 XOR 版本。

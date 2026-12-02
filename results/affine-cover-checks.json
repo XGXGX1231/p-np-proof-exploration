@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "status": "Finite validation only; no proof of P=NP or P!=NP.",
+  "limits": {
+    "maximum_exhaustive_affine_ambient_dimension": 3,
+    "maximum_product_blocks": 3,
+    "sample_affine_ambient_dimension": 6,
+    "maximum_sample_affine_dimension": 4,
+    "maximum_random_trials": 5000
+  },
+  "one_block_affine_spaces": {
+    "nonempty_subsets_examined": 255,
+    "all_nonempty_affine_spaces": 51,
+    "affine_spaces_by_dimension": {
+      "0": 8,
+      "1": 28,
+      "2": 14,
+      "3": 1
+    },
+    "legal_spaces_avoiding_zero": 35,
+    "legal_spaces_by_dimension": {
+      "0": 7,
+      "1": 21,
+      "2": 7
+    },
+    "maximum_legal_dimension": 2,
+    "all_legal_spaces_extend_to_a_valid_hyperplane": true,
+    "extension_count_histogram": {
+      "1": 7,
+      "2": 21,
+      "4": 7
+    }
+  },
+  "single_block_cover": {
+    "subsets_checked": 128,
+    "minimum_cover_size": 3,
+    "witness_normals": [
+      1,
+      2,
+      4
+    ],
+    "two_plane_covers": 0,
+    "three_plane_covers": 28,
+    "maximum_two_plane_union": 6
+  },
+  "product_covers": [
+    {
+      "blocks": 1,
+      "variables": 3,
+      "target_model_count": 7,
+      "all_product_pieces_checked": 7,
+      "size_of_every_product_piece": 4,
+      "coverage_degree_in_complete_product_family": 4,
+      "volume_lower_bound_ceiling": 2,
+      "verified_coordinate_cover_size": 3,
+      "verified_coordinate_cover_union_size": 7,
+      "minimum_integer_cover_claimed": true
+    },
+    {
+      "blocks": 2,
+      "variables": 6,
+      "target_model_count": 49,
+      "all_product_pieces_checked": 49,
+      "size_of_every_product_piece": 16,
+      "coverage_degree_in_complete_product_family": 16,
+      "volume_lower_bound_ceiling": 4,
+      "verified_coordinate_cover_size": 9,
+      "verified_coordinate_cover_union_size": 49,
+      "minimum_integer_cover_claimed": false
+    },
+    {
+      "blocks": 3,
+      "variables": 9,
+      "target_model_count": 343,
+      "all_product_pieces_checked": 343,
+      "size_of_every_product_piece": 64,
+      "coverage_degree_in_complete_product_family": 64,
+      "volume_lower_bound_ceiling": 6,
+      "verified_coordinate_cover_size": 27,
+      "verified_coordinate_cover_union_size": 343,
+      "minimum_integer_cover_claimed": false
+    }
+  ],
+  "correlated_space_samples": {
+    "seed": 20261202,
+    "trials": 1000,
+    "ambient_dimension": 6,
+    "generated_by_dimension": {
+      "0": 200,
+      "1": 200,
+      "2": 200,
+      "3": 200,
+      "4": 200
+    },
+    "contained_by_dimension": {
+      "0": 150,
+      "1": 119,
+      "2": 53,
+      "3": 21,
+      "4": 2
+    },
+    "contained_random_spaces_checked": 345,
+    "noncontained_random_spaces_ignored": 655,
+    "genuinely_correlated_random_spaces": 147,
+    "maximum_contained_sample_size": 16,
+    "size_upper_bound": 16,
+    "explicit_correlated_fixture": {
+      "dimension": 2,
+      "size": 4,
+      "projection_sizes": [
+        4,
+        4
+      ],
+      "enlargement_normals": [
+        1,
+        1
+      ],
+      "enlarged_product_size": 16,
+      "proper_subset_of_projection_product": true,
+      "points": [
+        9,
+        27,
+        45,
+        63
+      ]
+    },
+    "violations": 0,
+    "exhaustive_six_coordinate_enumeration": false
+  },
+  "timestamp": "2026-12-02T14:42:08.014510+08:00",
+  "sha256": {
+    "experiments/check_affine_covers.py": "7ab17e750d41382f872ca1261a8a85ce27e1ab221022419d68eb613c50e9006c",
+    "tests/test_affine_covers.py": "33cbd4ca6930a2d3b0e72de22def0b41abd6f33b3e526b4a30792242b65443d7",
+    "notes/2026-12-02-affine-cover.md": "e738cb657b1be56846972753e5ff8fed61043e9e2b641ed6e4ddbd4c9b94edc7"
+  }
+}
